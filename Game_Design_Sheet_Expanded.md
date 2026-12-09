@@ -223,14 +223,13 @@ Additional Cards:
 
 - Glass Cannon
   - Your bullets deal 2.5x damage, but your weapon has half its normal ammunition.
-  - Does not stack with the 5x damage card.
+  - Does stack with the 5x damage card.
 
 - Ricochet
   - Bullets bounce off walls once before disappearing.
-  - Great for tight rooms, but slightly less reliable in open areas.
 
 - Chain Shot
-  - Every third bullet fired automatically bounces toward a nearby enemy after hitting its first target.
+  - Every bullet fired automatically bounces toward a nearby enemy after hitting its first target.
   - The chained shot deals 50% damage.
 
 - Scattershot
@@ -360,6 +359,10 @@ Relics:
 - You have 3 dashes
 
 Additional Relics:
+
+- The King's Sword
+  - Replaces your gun with a sword that instakills enemies and crits on bosses, but sets your max health to 1.
+  - Damage to bosses is calculated the same way the guns would be.  
 
 - Blood of the Gods
   - Killing an enemy restores 1% of your maximum health.
